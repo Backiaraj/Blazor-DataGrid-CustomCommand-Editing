@@ -2,9 +2,9 @@
 
 ## Overview
 
-This sample demonstrates how to perform editing operations in the Syncfusion Blazor DataGrid (`SfGrid`) using custom command buttons. The Grid is configured with built-in CRUD support through `GridEditSettings`, while row-level editing actions are exposed through a dedicated command column. Users can edit, delete, save, and cancel changes directly from the Grid by clicking command buttons without relying on double-click editing.
+This sample demonstrates how to perform editing operations in the Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) using custom command buttons. The Grid is configured with built-in CRUD support through `GridEditSettings`, while row-level editing actions are exposed through a dedicated command column. Users can edit, delete, save, and cancel changes directly from the Grid by clicking command buttons without relying on double-click editing.
 
-## Key Features
+## Features
 
 - Uses the Syncfusion Blazor `SfGrid` component with a strongly typed data source.
 - Binds data using the `DataSource` property (`Orders` collection).
@@ -22,40 +22,38 @@ This sample demonstrates how to perform editing operations in the Syncfusion Bla
 
 ## Prerequisites
 
-- Visual Studio 2022 or later oror Visual Studio Code
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository to your local machine.
-2. Open `CustomCommandEditing.sln` in Visual Studio 2022.
-3. Restore NuGet packages if they are not restored automatically.
-4. Build the solution.
-5. Run the project using **F5** or **Ctrl+F5**.
-6. Navigate to the page containing the DataGrid sample.
-7. Use the command buttons in the **Manage Records** column:
-   - Click **Edit** to modify a row.
-   - Click **Delete** to remove a row.
-   - Click **Save** to commit changes.
-   - Click **Cancel** to discard changes.
+* Checkout this project to a location in your disk.
+* Open the project (`CustomCommandEditing.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory.
+* Checkout this project to a location in your disk.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Navigate to the repository root.
 
 ```bash
+cd Blazor-DataGrid-CustomCommand-Editing
 dotnet restore
 dotnet run
 ```
 
-## Project Structure
+Open the URL displayed in the terminal after the application starts.
 
-- `Pages/Index.razor` — contains the `SfGrid` implementation, column definitions, command button configuration, sample data generation, and the `Order` model.
+## Project structure
 
-## Support and Feedback
+- `Pages/Home.razor` — contains the `SfGrid` implementation, column definitions, command button configuration, sample data generation, and the `Order` model.
+
+## Support and feedback
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
 - Full documentation on Blazor DataGrid globalization and localization: https://help.syncfusion.com/grid-sdk/blazor/data-grid/global-local
