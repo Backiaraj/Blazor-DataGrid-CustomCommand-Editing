@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates how to perform editing operations in the Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) using custom command buttons. The Grid is configured with built-in CRUD support through `GridEditSettings`, while row-level editing actions are exposed through a dedicated command column. Users can edit, delete, save, and cancel changes directly from the Grid by clicking command buttons without relying on double-click editing.
+This sample demonstrates how to perform editing operations in the [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) using custom command buttons. The Grid is configured with built-in CRUD support through `GridEditSettings`, while row-level editing actions are exposed through a dedicated command column. Users can edit, delete, save, and cancel changes directly from the Grid by clicking command buttons without relying on double-click editing.
 
 ## Features
 
