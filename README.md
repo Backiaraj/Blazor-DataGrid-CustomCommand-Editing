@@ -54,10 +54,6 @@ dotnet run
 
 Open the URL displayed in the terminal after the application starts.
 
-## Project structure
-
-- `Pages/Home.razor` — contains the `SfGrid` implementation, column definitions, command button configuration, sample data generation, and the `Order` model.
-
 ## Support and feedback
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
